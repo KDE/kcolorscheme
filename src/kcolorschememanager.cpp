@@ -140,8 +140,7 @@ void KColorSchemeManagerPrivate::activateSchemeInternal(const QString &colorSche
 
 QString KColorSchemeManagerPrivate::automaticColorSchemeId() const
 {
-    QString platformThemeSchemePath = qApp->property("KDE_COLOR_SCHEME_PATH").toString();
-    if (isKdePlatformTheme() || !platformThemeSchemePath.isEmpty()) {
+    if (isKdePlatformTheme()) {
         return QString();
     }
 
