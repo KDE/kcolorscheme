@@ -9,10 +9,10 @@
 
 #include "kcolorschememanager_p.h"
 
+#include "kcolorscheme.h"
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
-#include <kcolorscheme.h>
 
 #include <QDir>
 #include <QFileInfo>
